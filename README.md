@@ -5,7 +5,6 @@ A small online shop built with Flask for selling handmade charms and crafts. Cus
 
 Live URL: https://charmly-store.onrender.com/
 
-Health check:  https://charmly-store.onrender.com/api/health
 
 ## Features
 
