@@ -1,6 +1,8 @@
 # Charmly Store
 
 A small online shop built with Flask for selling handmade charms and crafts. Customers browse products by category, add items to a cart, and check out by paying through UPI. The shop owner manages products and verifies payments from an admin dashboard.
+Live URL: https://charmly-store.onrender.com/
+Health check:  https://charmly-store.onrender.com/api/health
 
 ## Features
 
